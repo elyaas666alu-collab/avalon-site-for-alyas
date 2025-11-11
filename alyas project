@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>تويوتا أفالون — معلومات وأسعار</title>
+  <style>
+    body{font-family: "Segoe UI", Tahoma, Arial, sans-serif;line-height:1.6;margin:0;padding:0;background:#f7f7f8;color:#111}
+    header{background:#0b5; padding:24px 16px; color:#003; text-align:center}
+    main{max-width:900px;margin:24px auto;padding:16px;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    h1{margin:0 0 8px;font-size:1.8rem}
+    .lead{color:#333;margin-bottom:12px}
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    th,td{padding:10px;border:1px solid #e3e3e3;text-align:center}
+    th{background:#fafafa}
+    .note{font-size:0.9rem;color:#555;margin-top:12px}
+    footer{margin-top:20px;background:#0b5;padding:16px;color:#003;text-align:center;border-top:4px solid rgba(0,0,0,0.05)}
+    .footer-name{font-weight:700}
+    .sources{font-size:0.8rem;color:#444;margin-top:10px;text-align:left}
+    a.source-link{color:#0a58a8;text-decoration:none}
+    @media (max-width:600px){header{padding:18px}main{margin:12px;padding:12px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>تويوتا أفالون</h1>
+    <div class="lead">سيارة سيدان فاخرة من تويوتا — راحة، موثوقية، ومساحة داخلية واسعة.</div>
+  </header>
+
+  <main>
+    <section>
+      <h2>نبذة عن الأفالون</h2>
+      <p>
+        تويوتا أفالون هي سيارة سيدان كاملة الحجم مع شهرة لراحتها ومتانتها. تم تصميمها لتقديم تجربة قيادة ناعمة ومساحة داخلية فاخرة للعائلة أو للرحلات الطويلة.
+      </p>
+    </section>
+
+    <section>
+      <h2>الطرازات الشائعة (أمثلة)</h2>
+      <ul>
+        <li>XLE — طراز أساسي مريح مع مواصفات مناسبة للعائلة.</li>
+        <li>Touring — طراز أقوى مع تجهيزات قيادة أكثر رياضية.</li>
+        <li>Limited / Premium — طرازات فاخرة بمزايا داخلية متقدمة.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>أسعار مقترحة (أمثلة للرصد السوقي)</h2>
+      <p class="note">الأسعار التالية أمثلة مُجمعة من مصادر السوق — تختلف الأسعار الحقيقية حسب البلد، الوكيل، سنة الطراز، والتجهيز.</p>
+
+      <table aria-label="جدول أسعار الأفالون">
+        <thead>
+          <tr>
+            <th>المنطقة / السوق</th>
+            <th>الطراز / ملاحظة</th>
+            <th>سعر تقريبي</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>المملكة العربية السعودية</td>
+            <td>نطاق أسعار جديد (نماذج 2025 ـ حسب المتاجر المحلية)</td>
+            <td>من ~120,900 إلى ~154,600 ريال سعودي</td>
+          </tr>
+          <tr>
+            <td>الولايات المتحدة</td>
+            <td>طراز أساسي XLE (كمثال لموديلات 2025)</td>
+            <td>ابتداءً من ~\$35,650 (MSRP)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="note">
+        ملاحظة إضافية: طرأت تغييرات في تشكيلة تويوتا في السنوات الأخيرة — طرازات وسوق الولايات المتحدة شهدت تحوّلات (بما في ذلك استبدال/إيقاف بعض الطرازات لصالح تشكيلات جديدة في بعض الأسواق). تأكد من التحقق عند الوكيل المحلي لأسعار دقيقة وعروض تمويل. 
+      </p>
+    </section>
+
+    <section>
+      <h2>نصائح قبل الشراء</h2>
+      <ol>
+        <li>قارن الأسعار لدى الوكلاء المحليين واطلب عرضًا مكتوبًا (كاش أو تقسيط).</li>
+        <li>تحقق من توفر قطع الغيار ومراكز الصيانة في منطقتك.</li>
+        <li>اطلب تجربة قيادة للتأكد من راحة المقعد ونوعية التعليق.</li>
+      </ol>
+    </section>
+
+    <div class="sources">
+      <strong>ملاحق المصادر (للاطلاع):</strong>
+      <ul>
+        <li>تقارير أسعار ومواصفات محلية وإقليمية (نماذج وأرقام سوقية)</li>
+        <li>معلومات حول وضع الطراز في بعض الأسواق (تغييرات/إيقاف طرازات)</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div>حقوق الموقع © 2025</div>
+    <div class="footer-name">إعداد: الياس علي صالح شعبه ١٠٣</div>
+  </footer>
+</body>
+</html>
